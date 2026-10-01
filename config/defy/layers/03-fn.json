@@ -1,0 +1,728 @@
+{
+  "device": {
+    "vendor": "Dygma",
+    "product": "Defy",
+    "keyboardType": "wireless",
+    "displayName": "Dygma Defy wireless"
+  },
+  "language": "en-US",
+  "layerName": "Fn",
+  "layerNames": [
+    {
+      "id": 0,
+      "name": "Base"
+    },
+    {
+      "id": 1,
+      "name": "Keypad"
+    },
+    {
+      "id": 2,
+      "name": "Fn"
+    },
+    {
+      "id": 3,
+      "name": "Nav"
+    },
+    {
+      "id": 4,
+      "name": "Symbols"
+    }
+  ],
+  "keymap": [
+    {
+      "keyCode": 58,
+      "label": "F1",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 59,
+      "label": "F2",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 60,
+      "label": "F3",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 61,
+      "label": "F4",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 62,
+      "label": "F5",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 63,
+      "label": "F6",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 0,
+      "label": "NO KEY",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 0,
+      "label": "NO KEY",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 64,
+      "label": "F7",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65,
+      "label": "F8",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 66,
+      "label": "F9",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 67,
+      "label": "F10",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 68,
+      "label": "F11",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 69,
+      "label": "F12",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 0,
+      "label": "NO KEY",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 0,
+      "label": "NO KEY",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 23786,
+      "label": "VOL -",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 23785,
+      "label": "VOL +",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 22733,
+      "label": "PLAY PAUSE",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 57,
+      "label": "CAPS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 70,
+      "label": "PRINT SCR",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 0,
+      "label": "NO KEY",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 0,
+      "label": "NO KEY",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 23664,
+      "label": "BRIGHT -",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 23663,
+      "label": "BRIGHT +",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 17154,
+      "label": "LED",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 54109,
+      "label": "BT PAIR",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 54108,
+      "label": "BATTERY",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 0,
+      "label": "NO KEY",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 0,
+      "label": "NO KEY",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 0,
+      "label": "NO KEY",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 0,
+      "label": "NO KEY",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 19682,
+      "label": "MUTE",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 22710,
+      "label": "PREV",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 22709,
+      "label": "NEXT",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 76,
+      "label": "DEL",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    },
+    {
+      "keyCode": 65535,
+      "label": "TRANS",
+      "extraLabel": ""
+    }
+  ],
+  "colormap": [
+    4,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    15,
+    12,
+    15,
+    7,
+    7,
+    9,
+    15,
+    15,
+    12,
+    3,
+    0,
+    1,
+    9,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    9,
+    15,
+    8,
+    15,
+    12,
+    15,
+    15,
+    15,
+    15,
+    15,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    15,
+    15,
+    15,
+    12,
+    3,
+    15,
+    15,
+    15,
+    12,
+    11,
+    0,
+    3,
+    12,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    15
+  ],
+  "palette": [
+    {
+      "r": 255,
+      "g": 196,
+      "b": 0,
+      "w": 0,
+      "rgb": "rgb(255, 196, 0)"
+    },
+    {
+      "r": 0,
+      "g": 254,
+      "b": 24,
+      "w": 0,
+      "rgb": "rgb(0, 254, 24)"
+    },
+    {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "w": 255,
+      "rgb": "rgb(0, 0, 0)"
+    },
+    {
+      "r": 231,
+      "g": 255,
+      "b": 0,
+      "w": 0,
+      "rgb": "rgb(231, 255, 0)"
+    },
+    {
+      "r": 0,
+      "g": 254,
+      "b": 234,
+      "w": 0,
+      "rgb": "rgb(0, 254, 234)"
+    },
+    {
+      "r": 0,
+      "g": 52,
+      "b": 255,
+      "w": 0,
+      "rgb": "rgb(0, 52, 255)"
+    },
+    {
+      "r": 255,
+      "g": 0,
+      "b": 232,
+      "w": 0,
+      "rgb": "rgb(255, 0, 232)"
+    },
+    {
+      "r": 0,
+      "g": 77,
+      "b": 168,
+      "w": 87,
+      "rgb": "rgb(0, 77, 168)"
+    },
+    {
+      "r": 125,
+      "g": 0,
+      "b": 235,
+      "w": 19,
+      "rgb": "rgb(125, 0, 235)"
+    },
+    {
+      "r": 20,
+      "g": 0,
+      "b": 36,
+      "w": 219,
+      "rgb": "rgb(20, 0, 36)"
+    },
+    {
+      "r": 85,
+      "g": 0,
+      "b": 126,
+      "w": 129,
+      "rgb": "rgb(85, 0, 126)"
+    },
+    {
+      "r": 255,
+      "g": 9,
+      "b": 0,
+      "w": 0,
+      "rgb": "rgb(255, 9, 0)"
+    },
+    {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "w": 0,
+      "rgb": "rgb(0, 0, 0)"
+    },
+    {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "w": 0,
+      "rgb": "rgb(0, 0, 0)"
+    },
+    {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "w": 0,
+      "rgb": "rgb(0, 0, 0)"
+    },
+    {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "w": 0,
+      "rgb": "rgb(0, 0, 0)"
+    }
+  ]
+}

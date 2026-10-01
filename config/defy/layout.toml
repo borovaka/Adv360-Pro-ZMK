@@ -1,0 +1,114 @@
+[[layers]]
+name = "Base"
+
+[layers.left]
+rows = [
+  "EQUAL  1  2  3  4  5  TOGGLE(Keypad)",
+  "TAB    Q  W  E  R  T  LBKT",
+  "ESC    A  S  D  F  G  CTRL+OPTION+LCMD",
+  "LSHIFT Z  X  C  V  B",
+]
+thumbs_upper_left_to_right = "LCTRL SPACE LOPTION LCMD"
+thumbs_lower_left_to_right = "HOLD(Symbols) HOLD(Fn) HOLD(Nav) BACKSPACE"
+
+[layers.right]
+rows = [
+  "GRAVE     6  7  8      9   0         MINUS",
+  "RBKT      Y  U  I      O   P         BACKSLASH",
+  "CTRL+OPTION+RCMD H J K L SEMICOLON QUOTE",
+  "          N  M  COMMA  DOT SLASH     RSHIFT",
+]
+thumbs_upper_left_to_right = "RCMD ROPTION SPACE RCTRL"
+thumbs_lower_left_to_right = "ENTER HOLD(Nav) HOLD(Fn) HOLD(Symbols)"
+
+[[layers]]
+name = "Keypad"
+
+[layers.left]
+rows = [
+  "TRANS TRANS TRANS TRANS TRANS TRANS TRANS",
+  "TRANS TRANS TRANS TRANS TRANS TRANS TRANS",
+  "TRANS TRANS TRANS TRANS TRANS TRANS TRANS",
+  "TRANS TRANS TRANS TRANS TRANS TRANS",
+]
+thumbs_upper_left_to_right = "TRANS TRANS TRANS TRANS"
+thumbs_lower_left_to_right = "TRANS TRANS TRANS TRANS"
+
+[layers.right]
+rows = [
+  "TRANS  TRANS NUM_LOCK KP_EQUAL KP_DIVIDE KP_MULTIPLY TRANS",
+  "TRANS  TRANS KP_7     KP_8     KP_9      KP_MINUS    TRANS",
+  "TRANS  TRANS KP_4     KP_5     KP_6      KP_PLUS     TRANS",
+  "       KP_DOT KP_1    KP_2     KP_3      KP_ENTER    TRANS",
+]
+thumbs_upper_left_to_right = "TRANS TRANS KP_0 TRANS"
+thumbs_lower_left_to_right = "TRANS TRANS TRANS TRANS"
+
+[[layers]]
+name = "Fn"
+
+[layers.left]
+rows = [
+  "F1   F2    F3           F4    F5    F6    TRANS",
+  "TRANS TRANS TRANS       TRANS TRANS TRANS TRANS",
+  "CAPS  TRANS PRINTSCREEN TRANS TRANS TRANS TRANS",
+  "TRANS TRANS TRANS       BT_PAIR TRANS BATTERY",
+]
+thumbs_upper_left_to_right = "TRANS TRANS TRANS TRANS"
+thumbs_lower_left_to_right = "TRANS TRANS TRANS DELETE"
+
+[layers.right]
+rows = [
+  "TRANS F7    F8              F9            F10        F11        F12",
+  "TRANS TRANS VOLUME_DOWN     VOLUME_UP     TRANS      PLAY_PAUSE TRANS",
+  "TRANS TRANS BRIGHTNESS_DOWN BRIGHTNESS_UP LED_TOGGLE TRANS      TRANS",
+  "      TRANS MUTE            PREVIOUS      NEXT       TRANS      TRANS",
+]
+thumbs_upper_left_to_right = "TRANS TRANS TRANS TRANS"
+thumbs_lower_left_to_right = "TRANS TRANS TRANS TRANS"
+
+[[layers]]
+name = "Nav"
+
+[layers.left]
+rows = [
+  "TRANS TRANS TRANS TRANS TRANS TRANS TRANS",
+  "TRANS TRANS TRANS TRANS TRANS TRANS TRANS",
+  "TRANS TRANS TRANS TRANS TRANS TRANS TRANS",
+  "TRANS TRANS TRANS TRANS TRANS TRANS",
+]
+thumbs_upper_left_to_right = "TRANS TRANS TRANS TRANS"
+thumbs_lower_left_to_right = "TRANS TRANS TRANS TRANS"
+
+[layers.right]
+rows = [
+  "TRANS TRANS TRANS TRANS TRANS TRANS TRANS",
+  "TRANS TRANS HOME PAGE_UP END TRANS TRANS",
+  "TRANS LEFT DOWN UP RIGHT DELETE TRANS",
+  "TRANS PAGE_DOWN CTRL+LEFT CTRL+RIGHT TRANS TRANS",
+]
+thumbs_upper_left_to_right = "TRANS TRANS TRANS TRANS"
+thumbs_lower_left_to_right = "TRANS TRANS TRANS TRANS"
+
+[[layers]]
+name = "Symbols"
+
+[layers.left]
+rows = [
+  "TRANS TRANS TRANS TRANS TRANS TRANS TRANS",
+  "TRANS SHIFT+1 SHIFT+2 SHIFT+3 SHIFT+4 SHIFT+5 TRANS",
+  "TRANS LBKT RBKT SHIFT+LBKT SHIFT+RBKT BACKSLASH TRANS",
+  "TRANS SHIFT+COMMA SHIFT+DOT SLASH SHIFT+SLASH SHIFT+BACKSLASH",
+]
+thumbs_upper_left_to_right = "TRANS TRANS TRANS TRANS"
+thumbs_lower_left_to_right = "TRANS TRANS TRANS TRANS"
+
+[layers.right]
+rows = [
+  "TRANS TRANS TRANS TRANS TRANS TRANS TRANS",
+  "TRANS SHIFT+6 SHIFT+7 SHIFT+8 GRAVE SHIFT+GRAVE TRANS",
+  "TRANS SHIFT+9 SHIFT+0 EQUAL SHIFT+EQUAL MINUS TRANS",
+  "SHIFT+MINUS SHIFT+SEMICOLON SEMICOLON QUOTE SHIFT+QUOTE TRANS",
+]
+thumbs_upper_left_to_right = "TRANS TRANS TRANS TRANS"
+thumbs_lower_left_to_right = "TRANS TRANS TRANS TRANS"
